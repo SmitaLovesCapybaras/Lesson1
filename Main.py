@@ -1,0 +1,5 @@
+print("Hello world!")
+print("My name is Smita!")
+print("I love playing 4 Squares!")
+print("The result of 3+5", 3+5)
+print("My favorite color is pink and purple!")
